@@ -48,7 +48,7 @@ for dir_ in os.listdir(DATA_DIR):
 
             # data.append(data_aux)
             # labels.append(dir_)
-            if len(data_aux) == 42:  # ПРОВЕРКА: должно быть 42 признака
+            if len(data_aux) == 42:  # проверка: должно быть 42 признака
                 data.append(data_aux)
                 labels.append(dir_)
             else:

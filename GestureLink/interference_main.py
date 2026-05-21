@@ -54,7 +54,7 @@ while True:
             letter = str(prediction[0]).strip()
             
             cv2.rectangle(frame, (x1, y1), (x2, y2), (0, 255, 0), 2)
-            cv2.putText(frame, letter, (x1, y1 - 10), cv2.FONT_HERSHEY_SIMPLEX, 1.5, (0, 0, 255), 3, cv2.LINE_AA)
+            cv2.putText(frame, letter, (x1, y1 - 10), cv2.FONT_HERSHEY_COMPLEX, 1.5, (0, 0, 255), 3, cv2.LINE_AA)
     
     cv2.imshow('Gesture Recognition', frame)
     if cv2.waitKey(1) & 0xFF == ord('q'):
@@ -62,3 +62,4 @@ while True:
 
 cap.release()
 cv2.destroyAllWindows()
+
